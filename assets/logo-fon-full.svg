@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" role="img" aria-label="FON '27 The Festival of Networking">
+  <g fill="#0B1C2C">
+    <path d="M24 18h56v14H42v22h34v14H42v38H24V18z"/>
+    <path d="M124 30c26 0 46 20 46 48s-20 46-46 46-46-20-46-46 20-46 46-46zm0 16c-15 0-26 12-26 30s11 30 26 30 26-12 26-30-11-30-26-30z"/>
+    <path d="M198 18h18v36l28 40V18h18v106h-18V70l-28-40v94h-18V18z"/>
+  </g>
+  <g fill="#FF2D7A">
+    <path d="M286 20c0 0 3-2 8-2s8 2 8 6-3 11-8 18h-10c5-7 8-13 8-17 0-2-1-3-4-3s-4 1-4 3l-3-5z"/>
+    <path d="M308 42c14-11 40-12 40 12 0 16-12 23-26 32l-22 14v16h56v16h-80V96l34-22c10-7 14-12 14-18 0-9-7-12-16-12-12 0-18 5-26 12l-12-14c10-10 24-20 38-20z"/>
+    <path d="M380 42h64v16H416l-22 64h-18l26-64h-22V42z"/>
+  </g>
+  <text x="260" y="138" text-anchor="middle" fill="#8B94A3" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="4.5">THE FESTIVAL OF NETWORKING</text>
+</svg>

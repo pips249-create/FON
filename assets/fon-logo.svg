@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" fill="none">
+  <defs>
+    <style>
+      .fon { font-family: Arial Black, Helvetica Neue, Arial, sans-serif; font-weight: 900; }
+      .sub { font-family: Helvetica Neue, Arial, sans-serif; font-weight: 600; }
+    </style>
+  </defs>
+  <!-- FON -->
+  <text class="fon" x="12" y="120" fill="#1A1F2B" font-size="118" letter-spacing="-7">FON</text>
+  <!-- Pink year -->
+  <text class="fon" x="430" y="120" fill="#E94E77" font-size="118" letter-spacing="-3">’27</text>
+  <!-- Cut through N diagonal -->
+  <rect x="318" y="36" width="14" height="98" fill="#FFFFFF" transform="rotate(-28 325 85)"/>
+  <!-- Tagline -->
+  <text class="sub" x="18" y="172" fill="#1A1F2B" font-size="19" letter-spacing="6.2">THE FESTIVAL OF NETWORKING</text>
+</svg>

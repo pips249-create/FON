@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+.python-version
+__pycache__/
+.venv/
+.env
+.idea/
+.vscode/
+*.swp

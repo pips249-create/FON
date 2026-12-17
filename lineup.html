@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Who’s speaking | FON ’27</title>
+    <meta
+      name="description"
+      content="Browse every company on the FON ’27 bill. Filter by Stage 1 or Stage 2, then book the hours you want."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo-link" href="index.html" aria-label="FON ’27 — The Festival of Networking">
+        <span class="wordmark wordmark-nav">
+          <span class="wordmark-main">FON<span class="wordmark-year">’27</span></span>
+          <span class="wordmark-sub">The Festival of Networking</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="exhibition.html">Attend</a>
+        <a href="lineup.html" aria-current="page">Line-up</a>
+        <a href="speak.html">Speak</a>
+        <a href="index.html#how">How it works</a>
+      </nav>
+      <a class="btn btn-small" href="exhibition.html#sessions">Book free</a>
+    </header>
+
+    <main>
+      <section class="page-hero lineup-hero">
+        <div class="section-inner">
+          <p class="eyebrow">Full festival line-up</p>
+          <h1 class="display-title">Who’s speaking</h1>
+          <p class="section-lede">
+            Browse every company on the bill. Filter by stage, then book the hours you want on Attend.
+          </p>
+          <div class="hero-cta page-hero-cta">
+            <a class="btn" href="exhibition.html#sessions">Book hours</a>
+            <a class="btn btn-ghost" href="speak.html">Apply to speak</a>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="line-up">
+        <div class="section-inner">
+          <p class="eyebrow">Browse · Stage 1 &amp; Stage 2</p>
+          <h2 class="display-title">Companies on the bill</h2>
+          <p class="section-lede">
+            Full list as confirmed. Use it to choose hours — then book on Attend (max 3).
+          </p>
+
+          <div class="stand-filters" role="group" aria-label="Filter by stage">
+            <button type="button" class="filter-btn is-active" data-filter="all">All stages</button>
+            <button type="button" class="filter-btn" data-zone="spark">Stage 1</button>
+            <button type="button" class="filter-btn" data-zone="connect">Stage 2</button>
+          </div>
+
+          <div class="zone-block" data-zone-block="spark">
+            <h3 class="zone-title">Stage 1</h3>
+            <div class="stands">
+              <article class="stand stand-open" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/networker-uk.png?v=2" alt="The Networker UK" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>The Networker UK</h3>
+                  <p>Find events, organisers, and opportunities across the UK — ask how to list your group.</p>
+                  <div class="stand-tags">
+                    <span>Stage 1</span>
+                    <span>Platform</span>
+                  </div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="https://www.thenetworkeruk.com/" target="_blank" rel="noopener">Find out more</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand stand-open" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/lurnex.png?v=2" alt="Lurnex" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Lurnex</h3>
+                  <p>Coaching, clarity, and development that turns conversations into follow-through.</p>
+                  <div class="stand-tags">
+                    <span>Stage 1</span>
+                    <span>Learning</span>
+                  </div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="https://www.lurnex.net/" target="_blank" rel="noopener">Find out more</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand stand-headline" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/headline-sponsor.svg" alt="Headline Sponsor" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Headline Sponsor Co.</h3>
+                  <p>Placeholder stand for the festival headline partner — swap in brand and pitch when confirmed.</p>
+                  <div class="stand-tags">
+                    <span>Stage 1</span>
+                    <span>Headline</span>
+                  </div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/introbot.svg" alt="IntroBot" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>IntroBot</h3>
+                  <p>Lightweight intro matching for online rooms and events.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Tech</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/crm-stack.svg" alt="CRM Stack Co." />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>CRM Stack Co.</h3>
+                  <p>Tools and templates to keep follow-ups tidy after the festival.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Tools</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/learning-loop.svg" alt="Learning Loop" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Learning Loop</h3>
+                  <p>Micro-workshops and playbooks you can take back to your team.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Learning</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/sponsor-studio.svg" alt="Sponsor Studio" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Sponsor Studio</h3>
+                  <p>Demo how brands can sponsor days, sessions, and stages.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Sponsorship</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="zone-block" data-zone-block="connect">
+            <h3 class="zone-title">Stage 2</h3>
+            <div class="stands">
+              <article class="stand" data-status="open" data-zone="connect">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/bni.png" alt="BNI" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>BNI</h3>
+                  <p>Structured referral networking. Learn how chapters work and where to visit as a guest.</p>
+                  <div class="stand-tags"><span>Stage 2</span><span>Referrals</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="connect">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/women-who-lead.svg" alt="Women Who Lead" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Women Who Lead</h3>
+                  <p>A supportive room for women in business — mentoring, referrals, and community.</p>
+                  <div class="stand-tags"><span>Stage 2</span><span>Community</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="connect">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/pbn.png" alt="pbn" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>pbn</h3>
+                  <p>Perthshire Businesswomen’s Network — community, confidence, and connections.</p>
+                  <div class="stand-tags"><span>Stage 2</span><span>Network</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="connect">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/connect-circle.svg" alt="Connect Circle UK" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Connect Circle UK</h3>
+                  <p>Peer-led networking for founders and freelancers. Guest visits welcome.</p>
+                  <div class="stand-tags"><span>Stage 2</span><span>Founders</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="connect">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/northern-networkers.svg" alt="Northern Networkers" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Northern Networkers</h3>
+                  <p>Regional meetups and online rooms across the North of England.</p>
+                  <div class="stand-tags"><span>Stage 2</span><span>Regional</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="connect">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/referral-lab.svg" alt="Referral Lab" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Referral Lab</h3>
+                  <p>Structured referral practice — bring one ask, leave with intros.</p>
+                  <div class="stand-tags"><span>Stage 2</span><span>Referrals</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="connect">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/creative-collab.svg" alt="Creative Collab Club" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Creative Collab Club</h3>
+                  <p>For agencies, freelancers, and makers who want better collaborations.</p>
+                  <div class="stand-tags"><span>Stage 2</span><span>Creatives</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="connect">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/first-timer.svg" alt="First-Timer Circle" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>First-Timer Circle</h3>
+                  <p>Gentle formats for people new to networking.</p>
+                  <div class="stand-tags"><span>Stage 2</span><span>First-timers</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="connect">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/morning-meetup.svg" alt="Morning Meetup Crew" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Morning Meetup Crew</h3>
+                  <p>Early-bird rooms for people who network before 9am.</p>
+                  <div class="stand-tags"><span>Stage 2</span><span>Early birds</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="zone-block" data-zone-block="spark">
+            <h3 class="zone-title">Stage 1 · more</h3>
+            <div class="stands">
+              <article class="stand stand-open" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/watford-chamber.png" alt="Watford Chamber" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Watford &amp; West Herts Chamber</h3>
+                  <p>Local business community, events, and member support across Watford &amp; West Herts.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Chamber</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand stand-open" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/sheffield-chamber.png" alt="Sheffield Chamber" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Sheffield Chamber of Commerce</h3>
+                  <p>Support, advocacy, and networking for businesses across Sheffield and the region.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Chamber</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand stand-open" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/fsb.png" alt="FSB" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>FSB</h3>
+                  <p>Federation of Small Businesses — advice, lobbying, and community for UK small firms.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Association</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand stand-open" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/birmingham-hub.svg" alt="Birmingham Business Hub" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Birmingham Business Hub</h3>
+                  <p>City-focused connections, events, and member intros.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Local</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/edinburgh-forum.svg" alt="Edinburgh Enterprise Forum" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Edinburgh Enterprise Forum</h3>
+                  <p>Scottish business community with monthly mixers and specialist rooms.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Scotland</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/trade-export.svg" alt="Trade and Export Alliance" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Trade &amp; Export Alliance</h3>
+                  <p>Help for businesses looking beyond the UK market.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Export</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/hospitality-gb.svg" alt="Hospitality Network GB" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Hospitality Network GB</h3>
+                  <p>Operators, suppliers, and partners across hospitality.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Hospitality</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/coach-collective.svg" alt="Coach Collective" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Coach Collective</h3>
+                  <p>Find a coach who fits — discovery chats after the pitch block.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Coaching</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/podcast-partners.svg" alt="Podcast Partners" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Podcast Partners</h3>
+                  <p>Guest booking, cross-promos, and content collabs.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Media</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/green-alliance.svg" alt="Green Business Alliance" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Green Business Alliance</h3>
+                  <p>Sustainability-focused businesses and partners.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Sustainability</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/follow-up-factory.svg" alt="Follow-Up Factory" />
+                  </div>
+                  <span class="pitch-slot">On the bill</span>
+                </div>
+                <div>
+                  <h3>Follow-Up Factory</h3>
+                  <p>Templates and systems so conversations don’t die on Friday.</p>
+                  <div class="stand-tags"><span>Stage 1</span><span>Systems</span></div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="#" data-join-stage>Book session</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="section path-band">
+        <div class="section-inner path-band-inner">
+          <h2 class="display-title">Found who you want?</h2>
+          <p>Book up to 3 hours on Stage 1 or Stage 2.</p>
+          <a class="btn btn-light" href="exhibition.html#sessions">Go to Attend</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wordmark wordmark-footer" aria-hidden="true">
+        <span class="wordmark-main">FON<span class="wordmark-year">’27</span></span>
+        <span class="wordmark-sub">The Festival of Networking</span>
+      </div>
+      <p>
+        <a href="index.html">Home</a>
+        · <a href="exhibition.html">Attend</a>
+        · <a href="speak.html">Speak</a>
+        · March 2027
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
