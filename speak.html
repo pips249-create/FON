@@ -6,7 +6,7 @@
     <title>Speak | FON ’27 — The Festival of Networking</title>
     <meta
       name="description"
-      content="Apply to speak at FON ’27. £10 for five minutes on stage, and host-led networking with the room."
+      content="Apply to speak at FON ’27. £10 for five minutes on stage, then meet the people who heard you."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,9 +17,9 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header site-header-on-hero">
       <a class="logo-link" href="index.html" aria-label="FON ’27 — The Festival of Networking">
-        <span class="wordmark wordmark-nav">
+        <span class="wordmark wordmark-nav wordmark-on-dark">
           <span class="wordmark-main">FON<span class="wordmark-year">’27</span></span>
           <span class="wordmark-sub">The Festival of Networking</span>
         </span>
@@ -27,55 +27,72 @@
       <nav class="nav" aria-label="Primary">
         <a href="exhibition.html">Attend</a>
         <a href="lineup.html">Line-up</a>
+        <a href="forum.html">Forum</a>
         <a href="speak.html" aria-current="page">Speak</a>
-        <a href="index.html#how">How it works</a>
       </nav>
       <a class="btn btn-small" href="mailto:hi@thenetworkeruk.com?subject=FON%2027%20Apply%20to%20speak">Apply</a>
     </header>
 
     <main>
-      <section class="page-hero speak-hero">
-        <div class="section-inner">
-          <p class="eyebrow">Speakers · £10 · 5 minutes</p>
-          <h1 class="display-title">Take the stage. Then meet the room.</h1>
-          <p class="section-lede speak-lede">
-            Five minutes to pitch your business. Then the host opens breakouts so people can talk to you —
-            not just watch you.
+      <section class="hero hero-photo subpage-hero" aria-label="Speak">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="assets/hero-speak.jpg"
+            alt=""
+          />
+          <div class="hero-shade"></div>
+        </div>
+        <div class="hero-inner">
+          <p class="eyebrow eyebrow-on-dark">Speak · £10 · 5 minutes</p>
+          <h1 class="display-title display-on-dark">Five minutes. Then they come to you.</h1>
+          <p class="lede lede-on-dark">
+            You’re not dumping slides into the void — after you pitch, you’re put into rooms with the people who just heard you.
           </p>
-          <div class="hero-cta page-hero-cta">
+          <div class="hero-cta">
             <a class="btn" href="mailto:hi@thenetworkeruk.com?subject=FON%2027%20Apply%20to%20speak">Apply to speak</a>
-            <a class="btn btn-ghost" href="exhibition.html">I’m attending instead</a>
+            <a class="btn btn-light" href="exhibition.html">I’d rather attend</a>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="section-inner">
-          <div class="speak-grid">
-            <article class="speak-point">
-              <p class="speak-num">01</p>
-              <h2>Your slot</h2>
-              <p>£10 for five minutes in an hourly pitch block on Stage 1 or Stage 2. Two days, 10:00–16:00 UK.</p>
-            </article>
-            <article class="speak-point">
-              <p class="speak-num">02</p>
-              <h2>Then networking</h2>
-              <p>Stay for host-led breakouts with the people who just heard you. That’s the point of FON.</p>
-            </article>
-            <article class="speak-point">
-              <p class="speak-num">03</p>
-              <h2>Invite &amp; save</h2>
-              <p>Bring new attendees and get a discount on your slot fee. Growth for the room, stage time for you.</p>
-            </article>
+      <section class="section speak-steps">
+        <div class="section-inner speak-steps-inner">
+          <p class="eyebrow">How speaking works</p>
+          <h2 class="display-title">Pay once. Be remembered.</h2>
+          <ol class="how-timeline">
+            <li>
+              <span class="how-time">1</span>
+              <div>
+                <h3>Claim five minutes</h3>
+                <p>£10 on Stage 1 or Stage 2 — say what you do, properly</p>
+              </div>
+            </li>
+            <li>
+              <span class="how-time">2</span>
+              <div>
+                <h3>Stay in the room</h3>
+                <p>You’re put into rooms with people who already heard the pitch</p>
+              </div>
+            </li>
+            <li>
+              <span class="how-time">3</span>
+              <div>
+                <h3>Hour forum</h3>
+                <p>You’re in with everyone who attended that hour — pitches listed on your card</p>
+              </div>
+            </li>
+          </ol>
+          <div class="hero-cta">
+            <a class="btn" href="mailto:hi@thenetworkeruk.com?subject=FON%2027%20Apply%20to%20speak">Apply to speak — £10</a>
           </div>
         </div>
       </section>
 
       <section class="section path-band">
         <div class="section-inner path-band-inner">
-          <h2 class="display-title">Ready?</h2>
-          <p>Tell us who you are and which stage fits. We’ll come back with a slot.</p>
-          <a class="btn btn-light" href="mailto:hi@thenetworkeruk.com?subject=FON%2027%20Apply%20to%20speak">Apply to speak — £10</a>
+          <h2 class="display-title">Don’t wait for warm intros.</h2>
+          <p>Make the first move — we’ll place you on a stage that fits.</p>
+          <a class="btn btn-light" href="mailto:hi@thenetworkeruk.com?subject=FON%2027%20Apply%20to%20speak">Apply to speak</a>
         </div>
       </section>
     </main>

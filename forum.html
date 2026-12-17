@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forum | FON ’27 — The Festival of Networking</title>
+    <meta
+      name="description"
+      content="FON ’27 hour forums — everyone who booked that slot, not just speakers. Ticket + slot unlocks the room."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo-link" href="index.html" aria-label="FON ’27 — The Festival of Networking">
+        <span class="wordmark wordmark-nav">
+          <span class="wordmark-main">FON<span class="wordmark-year">’27</span></span>
+          <span class="wordmark-sub">The Festival of Networking</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="exhibition.html">Attend</a>
+        <a href="lineup.html">Line-up</a>
+        <a href="forum.html" aria-current="page">Forum</a>
+        <a href="speak.html">Speak</a>
+      </nav>
+      <a class="btn btn-small" href="exhibition.html#ticket">Get ticket</a>
+    </header>
+
+    <main>
+      <section class="section forum-hero">
+        <div class="section-inner">
+          <p class="eyebrow">After each hour</p>
+          <h1 class="display-title">Hour forums</h1>
+          <p class="section-lede">
+            For <strong>everyone who was in that room</strong> — attendees and speakers alike
+            (up to 60). Get a ticket, book a slot, unlock that hour’s forum. One company card each:
+            who they are, how to follow up. Speakers also list the talks they pitched.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="section-inner">
+          <p class="forum-rule">Everyone who booked the slot · not just the six who spoke</p>
+
+          <div class="forum-hour-picker" role="tablist" aria-label="Hour forums">
+            <button type="button" class="forum-hour-tab is-active" data-forum="d1-1000-s1" role="tab" aria-selected="true">
+              Day 1 · 10:00 · Stage 1
+            </button>
+            <button type="button" class="forum-hour-tab" data-forum="d1-1200-s1" role="tab" aria-selected="false">
+              Day 1 · 12:00 · Stage 1
+            </button>
+            <a class="forum-hour-tab forum-hour-locked" href="exhibition.html#ticket">
+              Other hours — ticket + slot to unlock
+            </a>
+          </div>
+
+          <div class="forum-room is-active" data-forum-panel="d1-1000-s1" role="tabpanel">
+            <header class="forum-room-head">
+              <h2>Day 1 · 10:00–11:00 · Stage 1</h2>
+              <p>48 people booked this hour · speakers marked · demo sample</p>
+            </header>
+
+            <div class="forum-companies">
+              <article class="forum-company forum-company-attendee">
+                <header class="forum-company-top">
+                  <div class="forum-company-mark" aria-hidden="true">MC</div>
+                  <div>
+                    <h3>Maple &amp; Co Accountants</h3>
+                    <p class="forum-meta">Attended this hour</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  Accountancy for growing SMEs. Looking for referrals and complementary partners.
+                </p>
+                <p class="forum-link"><a href="#">Get in touch</a></p>
+              </article>
+
+              <article class="forum-company forum-company-attendee">
+                <header class="forum-company-top">
+                  <div class="forum-company-mark" aria-hidden="true">HS</div>
+                  <div>
+                    <h3>Harbour Street Mortgage</h3>
+                    <p class="forum-meta">Attended this hour</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  Residential and buy-to-let advice. Happy to swap intros with local professionals.
+                </p>
+                <p class="forum-link"><a href="#">Book a chat</a></p>
+              </article>
+
+              <article class="forum-company forum-company-attendee">
+                <header class="forum-company-top">
+                  <div class="forum-company-mark" aria-hidden="true">NV</div>
+                  <div>
+                    <h3>Northvale Design</h3>
+                    <p class="forum-meta">Attended this hour</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  Brand and web for service businesses. Open to collabs and client intros.
+                </p>
+                <p class="forum-link"><a href="#">Website</a></p>
+              </article>
+
+              <article class="forum-company forum-company-attendee">
+                <header class="forum-company-top">
+                  <div class="forum-company-mark" aria-hidden="true">OR</div>
+                  <div>
+                    <h3>Oak &amp; Ridge HR</h3>
+                    <p class="forum-meta">Attended this hour</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  People ops for small teams. Looking to meet founders and ops leads in the room.
+                </p>
+                <p class="forum-link"><a href="#">Connect</a></p>
+              </article>
+
+              <article class="forum-company">
+                <header class="forum-company-top">
+                  <img src="assets/sponsors/networker-uk.png?v=2" alt="" />
+                  <div>
+                    <h3>The Networker UK</h3>
+                    <p class="forum-meta">Spoke this hour</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  UK networking events, organiser pages, and opportunities in one place.
+                </p>
+                <ul class="forum-talks">
+                  <li>
+                    <span class="forum-talk-label">Pitch</span>
+                    Finding events &amp; organisers
+                  </li>
+                </ul>
+                <p class="forum-link"><a href="https://www.thenetworkeruk.com/" target="_blank" rel="noopener">thenetworkeruk.com</a></p>
+              </article>
+
+              <article class="forum-company">
+                <header class="forum-company-top">
+                  <img src="assets/sponsors/stands/learning-loop.svg" alt="" />
+                  <div>
+                    <h3>Digital Growth 101</h3>
+                    <p class="forum-meta">Spoke this hour · also pitched later</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  Practical digital growth for small businesses — SEO and LinkedIn.
+                </p>
+                <ul class="forum-talks">
+                  <li>
+                    <span class="forum-talk-label">10:00 Stage 1</span>
+                    SEO
+                  </li>
+                  <li>
+                    <span class="forum-talk-label">12:00 Stage 1</span>
+                    Managing LinkedIn
+                  </li>
+                </ul>
+                <p class="forum-link"><a href="#">Request the checklist</a></p>
+              </article>
+
+              <article class="forum-company forum-company-attendee">
+                <header class="forum-company-top">
+                  <div class="forum-company-mark" aria-hidden="true">BL</div>
+                  <div>
+                    <h3>Bright Lane Legal</h3>
+                    <p class="forum-meta">Attended this hour</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  Commercial contracts for founders. Keen to meet accountants and agencies.
+                </p>
+                <p class="forum-link"><a href="#">Email us</a></p>
+              </article>
+
+              <article class="forum-company">
+                <header class="forum-company-top">
+                  <img src="assets/sponsors/lurnex.png?v=2" alt="" />
+                  <div>
+                    <h3>Lurnex</h3>
+                    <p class="forum-meta">Spoke this hour</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  Coaching and development so conversations turn into follow-through.
+                </p>
+                <ul class="forum-talks">
+                  <li>
+                    <span class="forum-talk-label">Pitch</span>
+                    Coaching that sticks
+                  </li>
+                </ul>
+                <p class="forum-link"><a href="https://www.lurnex.net/" target="_blank" rel="noopener">lurnex.net</a></p>
+              </article>
+            </div>
+          </div>
+
+          <div class="forum-room" data-forum-panel="d1-1200-s1" role="tabpanel" hidden>
+            <header class="forum-room-head">
+              <h2>Day 1 · 12:00–13:00 · Stage 1</h2>
+              <p>Different slot = different room of people · unlock with that booking</p>
+            </header>
+
+            <div class="forum-companies">
+              <article class="forum-company forum-company-attendee">
+                <header class="forum-company-top">
+                  <div class="forum-company-mark" aria-hidden="true">KP</div>
+                  <div>
+                    <h3>Kiln Print Co.</h3>
+                    <p class="forum-meta">Attended this hour</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  Print and packaging for retail brands. Looking for designers and marketers.
+                </p>
+                <p class="forum-link"><a href="#">Say hello</a></p>
+              </article>
+
+              <article class="forum-company forum-company-attendee">
+                <header class="forum-company-top">
+                  <div class="forum-company-mark" aria-hidden="true">TW</div>
+                  <div>
+                    <h3>Tidewell Coaching</h3>
+                    <p class="forum-meta">Attended this hour</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  Leadership coaching for first-time managers. Open to partnerships.
+                </p>
+                <p class="forum-link"><a href="#">Book intro</a></p>
+              </article>
+
+              <article class="forum-company">
+                <header class="forum-company-top">
+                  <img src="assets/sponsors/stands/learning-loop.svg" alt="" />
+                  <div>
+                    <h3>Digital Growth 101</h3>
+                    <p class="forum-meta">Spoke this hour · also pitched earlier</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  Practical digital growth for small businesses — SEO and LinkedIn.
+                </p>
+                <ul class="forum-talks">
+                  <li>
+                    <span class="forum-talk-label">10:00 Stage 1</span>
+                    SEO
+                  </li>
+                  <li>
+                    <span class="forum-talk-label">12:00 Stage 1</span>
+                    Managing LinkedIn
+                  </li>
+                </ul>
+                <p class="forum-link"><a href="#">Request the checklist</a></p>
+              </article>
+
+              <article class="forum-company forum-company-attendee">
+                <header class="forum-company-top">
+                  <div class="forum-company-mark" aria-hidden="true">SF</div>
+                  <div>
+                    <h3>Southfield Finance</h3>
+                    <p class="forum-meta">Attended this hour</p>
+                  </div>
+                </header>
+                <p class="forum-about">
+                  Cashflow and funding advice for SMEs. Happy to follow up with anyone from this hour.
+                </p>
+                <p class="forum-link"><a href="#">Website</a></p>
+              </article>
+            </div>
+          </div>
+
+          <p class="forum-note">
+            Demo only — live hour forums list everyone who booked that slot, after the session ends.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wordmark wordmark-footer" aria-hidden="true">
+        <span class="wordmark-main">FON<span class="wordmark-year">’27</span></span>
+        <span class="wordmark-sub">The Festival of Networking</span>
+      </div>
+      <p>
+        <a href="index.html">Home</a>
+        · <a href="exhibition.html">Attend</a>
+        · <a href="lineup.html">Line-up</a>
+        · <a href="forum.html">Forum</a>
+        · March 2027
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

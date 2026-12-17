@@ -17,9 +17,9 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header site-header-on-hero">
       <a class="logo-link" href="index.html" aria-label="FON ’27 — The Festival of Networking">
-        <span class="wordmark wordmark-nav">
+        <span class="wordmark wordmark-nav wordmark-on-dark">
           <span class="wordmark-main">FON<span class="wordmark-year">’27</span></span>
           <span class="wordmark-sub">The Festival of Networking</span>
         </span>
@@ -27,34 +27,36 @@
       <nav class="nav" aria-label="Primary">
         <a href="exhibition.html">Attend</a>
         <a href="lineup.html" aria-current="page">Line-up</a>
+        <a href="forum.html">Forum</a>
         <a href="speak.html">Speak</a>
-        <a href="index.html#how">How it works</a>
       </nav>
-      <a class="btn btn-small" href="exhibition.html#sessions">Book free</a>
+      <a class="btn btn-small" href="exhibition.html#ticket">Get ticket</a>
     </header>
 
     <main>
-      <section class="page-hero lineup-hero">
-        <div class="section-inner">
-          <p class="eyebrow">Full festival line-up</p>
-          <h1 class="display-title">Who’s speaking</h1>
-          <p class="section-lede">
-            Browse every company on the bill. Filter by stage, then book the hours you want on Attend.
+      <section class="hero hero-photo subpage-hero" aria-label="Line-up">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="assets/mood-constellation.jpg"
+            alt=""
+          />
+          <div class="hero-shade"></div>
+        </div>
+        <div class="hero-inner">
+          <p class="eyebrow eyebrow-on-dark">The line-up</p>
+          <h1 class="display-title display-on-dark">Who’s pitching — pick your three.</h1>
+          <p class="lede lede-on-dark">
+            Get a ticket, then book three slots. Use this list to choose — each booked hour unlocks that room’s forum.
           </p>
-          <div class="hero-cta page-hero-cta">
-            <a class="btn" href="exhibition.html#sessions">Book hours</a>
-            <a class="btn btn-ghost" href="speak.html">Apply to speak</a>
+          <div class="hero-cta">
+            <a class="btn" href="#line-up">Browse the bill</a>
+            <a class="btn btn-light" href="exhibition.html#ticket">Get ticket, then book</a>
           </div>
         </div>
       </section>
-      <section class="section" id="line-up">
-        <div class="section-inner">
-          <p class="eyebrow">Browse · Stage 1 &amp; Stage 2</p>
-          <h2 class="display-title">Companies on the bill</h2>
-          <p class="section-lede">
-            Full list as confirmed. Use it to choose hours — then book on Attend (max 3).
-          </p>
 
+      <section class="section lineup-section" id="line-up">
+        <div class="section-inner">
           <div class="stand-filters" role="group" aria-label="Filter by stage">
             <button type="button" class="filter-btn is-active" data-filter="all">All stages</button>
             <button type="button" class="filter-btn" data-zone="spark">Stage 1</button>
@@ -69,11 +71,12 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/networker-uk.png?v=2" alt="The Networker UK" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>The Networker UK</h3>
-                  <p>Find events, organisers, and opportunities across the UK — ask how to list your group.</p>
+                  <p class="pitch-focus">Pitch · Finding events &amp; organisers</p>
+                  <p>UK events, organiser pages, and opportunities in one place.</p>
                   <div class="stand-tags">
                     <span>Stage 1</span>
                     <span>Platform</span>
@@ -88,13 +91,58 @@
               <article class="stand stand-open" data-status="open" data-zone="spark">
                 <div class="stand-top">
                   <div class="stand-logo">
+                    <img src="assets/sponsors/stands/learning-loop.svg" alt="Digital Growth 101" />
+                  </div>
+                  <span class="pitch-slot">10:00 · Stage 1</span>
+                </div>
+                <div>
+                  <h3>Digital Growth 101</h3>
+                  <p class="pitch-focus">Pitch · SEO</p>
+                  <p>Practical SEO moves small businesses can use without a huge budget.</p>
+                  <div class="stand-tags">
+                    <span>10:00–11:00</span>
+                    <span>Stage 1</span>
+                  </div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="exhibition.html#sessions">Book this hour</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand stand-open" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
+                    <img src="assets/sponsors/stands/learning-loop.svg" alt="Digital Growth 101" />
+                  </div>
+                  <span class="pitch-slot">12:00 · Stage 1</span>
+                </div>
+                <div>
+                  <h3>Digital Growth 101</h3>
+                  <p class="pitch-focus">Pitch · Managing LinkedIn</p>
+                  <p>How to use LinkedIn for warm intros — second hour, same firm.</p>
+                  <div class="stand-tags">
+                    <span>12:00–13:00</span>
+                    <span>Stage 1</span>
+                  </div>
+                  <div class="stand-actions">
+                    <a class="btn btn-teal btn-small" href="exhibition.html#sessions">Book this hour</a>
+                    <a class="btn btn-ghost btn-small" href="#" data-book-121>Book 1:1</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="stand stand-open" data-status="open" data-zone="spark">
+                <div class="stand-top">
+                  <div class="stand-logo">
                     <img src="assets/sponsors/lurnex.png?v=2" alt="Lurnex" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Lurnex</h3>
-                  <p>Coaching, clarity, and development that turns conversations into follow-through.</p>
+                  <p class="pitch-focus">Pitch · Coaching that sticks</p>
+                  <p>Clarity and development that turns conversations into follow-through.</p>
                   <div class="stand-tags">
                     <span>Stage 1</span>
                     <span>Learning</span>
@@ -111,11 +159,12 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/headline-sponsor.svg" alt="Headline Sponsor" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Headline Sponsor Co.</h3>
-                  <p>Placeholder stand for the festival headline partner — swap in brand and pitch when confirmed.</p>
+                  <p class="pitch-focus">Pitch · Festival headline partner</p>
+                  <p>Placeholder — swap in brand and pitch focus when confirmed.</p>
                   <div class="stand-tags">
                     <span>Stage 1</span>
                     <span>Headline</span>
@@ -132,10 +181,11 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/introbot.svg" alt="IntroBot" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>IntroBot</h3>
+                  <p class="pitch-focus">Pitch · Intro matching</p>
                   <p>Lightweight intro matching for online rooms and events.</p>
                   <div class="stand-tags"><span>Stage 1</span><span>Tech</span></div>
                   <div class="stand-actions">
@@ -150,10 +200,11 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/crm-stack.svg" alt="CRM Stack Co." />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>CRM Stack Co.</h3>
+                  <p class="pitch-focus">Pitch · Follow-up systems</p>
                   <p>Tools and templates to keep follow-ups tidy after the festival.</p>
                   <div class="stand-tags"><span>Stage 1</span><span>Tools</span></div>
                   <div class="stand-actions">
@@ -168,10 +219,11 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/learning-loop.svg" alt="Learning Loop" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Learning Loop</h3>
+                  <p class="pitch-focus">Pitch · Habit building</p>
                   <p>Micro-workshops and playbooks you can take back to your team.</p>
                   <div class="stand-tags"><span>Stage 1</span><span>Learning</span></div>
                   <div class="stand-actions">
@@ -186,7 +238,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/sponsor-studio.svg" alt="Sponsor Studio" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Sponsor Studio</h3>
@@ -209,10 +261,11 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/bni.png" alt="BNI" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 2</span>
                 </div>
                 <div>
                   <h3>BNI</h3>
+                  <p class="pitch-focus">Pitch · Structured referrals</p>
                   <p>Structured referral networking. Learn how chapters work and where to visit as a guest.</p>
                   <div class="stand-tags"><span>Stage 2</span><span>Referrals</span></div>
                   <div class="stand-actions">
@@ -227,7 +280,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/women-who-lead.svg" alt="Women Who Lead" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 2</span>
                 </div>
                 <div>
                   <h3>Women Who Lead</h3>
@@ -245,7 +298,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/pbn.png" alt="pbn" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 2</span>
                 </div>
                 <div>
                   <h3>pbn</h3>
@@ -263,7 +316,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/connect-circle.svg" alt="Connect Circle UK" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 2</span>
                 </div>
                 <div>
                   <h3>Connect Circle UK</h3>
@@ -281,7 +334,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/northern-networkers.svg" alt="Northern Networkers" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 2</span>
                 </div>
                 <div>
                   <h3>Northern Networkers</h3>
@@ -299,7 +352,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/referral-lab.svg" alt="Referral Lab" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 2</span>
                 </div>
                 <div>
                   <h3>Referral Lab</h3>
@@ -317,7 +370,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/creative-collab.svg" alt="Creative Collab Club" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 2</span>
                 </div>
                 <div>
                   <h3>Creative Collab Club</h3>
@@ -335,7 +388,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/first-timer.svg" alt="First-Timer Circle" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 2</span>
                 </div>
                 <div>
                   <h3>First-Timer Circle</h3>
@@ -353,7 +406,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/morning-meetup.svg" alt="Morning Meetup Crew" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 2</span>
                 </div>
                 <div>
                   <h3>Morning Meetup Crew</h3>
@@ -376,7 +429,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/watford-chamber.png" alt="Watford Chamber" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Watford &amp; West Herts Chamber</h3>
@@ -394,7 +447,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/sheffield-chamber.png" alt="Sheffield Chamber" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Sheffield Chamber of Commerce</h3>
@@ -412,7 +465,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/fsb.png" alt="FSB" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>FSB</h3>
@@ -430,7 +483,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/birmingham-hub.svg" alt="Birmingham Business Hub" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Birmingham Business Hub</h3>
@@ -448,7 +501,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/edinburgh-forum.svg" alt="Edinburgh Enterprise Forum" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Edinburgh Enterprise Forum</h3>
@@ -466,7 +519,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/trade-export.svg" alt="Trade and Export Alliance" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Trade &amp; Export Alliance</h3>
@@ -484,7 +537,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/hospitality-gb.svg" alt="Hospitality Network GB" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Hospitality Network GB</h3>
@@ -502,7 +555,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/coach-collective.svg" alt="Coach Collective" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Coach Collective</h3>
@@ -520,7 +573,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/podcast-partners.svg" alt="Podcast Partners" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Podcast Partners</h3>
@@ -538,7 +591,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/green-alliance.svg" alt="Green Business Alliance" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Green Business Alliance</h3>
@@ -556,7 +609,7 @@
                   <div class="stand-logo">
                     <img src="assets/sponsors/stands/follow-up-factory.svg" alt="Follow-Up Factory" />
                   </div>
-                  <span class="pitch-slot">On the bill</span>
+                  <span class="pitch-slot">Stage 1</span>
                 </div>
                 <div>
                   <h3>Follow-Up Factory</h3>
@@ -577,7 +630,7 @@
       <section class="section path-band">
         <div class="section-inner path-band-inner">
           <h2 class="display-title">Found who you want?</h2>
-          <p>Book up to 3 hours on Stage 1 or Stage 2.</p>
+          <p>Get a ticket, then book up to 3 slots on Stage 1 or Stage 2.</p>
           <a class="btn btn-light" href="exhibition.html#sessions">Go to Attend</a>
         </div>
       </section>

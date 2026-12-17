@@ -69,10 +69,38 @@ if (filterButtons.length && stands.length) {
   });
 }
 
+const dayTabs = document.querySelectorAll(".day-tab");
+const dayPanels = document.querySelectorAll("[data-day-panel]");
+
+if (dayTabs.length && dayPanels.length) {
+  dayTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const day = tab.dataset.day;
+      dayTabs.forEach((item) => {
+        const active = item === tab;
+        item.classList.toggle("is-active", active);
+        item.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      dayPanels.forEach((panel) => {
+        const match = panel.dataset.dayPanel === day;
+        panel.classList.toggle("is-active", match);
+        panel.hidden = !match;
+      });
+    });
+  });
+}
+
+document.querySelectorAll("[data-get-ticket]").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    window.alert("Ticket reserved (demo). Free attend — card held; charged only if you no-show. Next: book up to 3 hour slots.");
+  });
+});
+
 document.querySelectorAll("[data-join], [data-join-stage]").forEach((link) => {
   link.addEventListener("click", (event) => {
     event.preventDefault();
-    window.alert("Reserved (demo). Free to book — up to 3 hours. Rooms of 60. Card held; charged only if you no-show.");
+    window.alert("Slot booked (demo). Ticket holders can book up to 3 hours. Rooms of 60.");
   });
 });
 
@@ -86,6 +114,27 @@ document.querySelectorAll("[data-queue], [data-more]").forEach((link) => {
 document.querySelectorAll("[data-book-121]").forEach((link) => {
   link.addEventListener("click", (event) => {
     event.preventDefault();
-    window.alert("Demo only — after host breakouts this opens optional longer 1:1 booking.");
+    window.alert("Demo only — after networking this opens optional longer 1:1 booking.");
   });
 });
+
+const forumTabs = document.querySelectorAll(".forum-hour-tab[data-forum]");
+const forumPanels = document.querySelectorAll("[data-forum-panel]");
+
+if (forumTabs.length && forumPanels.length) {
+  forumTabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const id = tab.dataset.forum;
+      forumTabs.forEach((item) => {
+        const active = item === tab;
+        item.classList.toggle("is-active", active);
+        item.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      forumPanels.forEach((panel) => {
+        const match = panel.dataset.forumPanel === id;
+        panel.classList.toggle("is-active", match);
+        panel.hidden = !match;
+      });
+    });
+  });
+}
